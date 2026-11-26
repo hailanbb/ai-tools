@@ -44,6 +44,7 @@
     ├── productivity-developer/ # 效能与开发工具分类目录
     │   ├── agency-agents/
     │   ├── agent-skills/
+    │   ├── agy-powertools/
     │   ├── ai-website-cloner-template/
     │   ├── andrej-karpathy-skills/
     │   ├── awesome-llm-apps/
@@ -150,6 +151,7 @@
 | **marketingskills** | Corey Haines 开发的 40+ AI Agent 营销与增长专属技能套件，覆盖 CRO 转化率优化、文案撰写、AI 搜索优化 (GEO/AEO)、付费投放与留存工程 | 当需要为产品制定营销与增长策略、优化落地页转化率、编写冷邮件与营销文案、搭建 A/B 测试或优化 AI 搜索引擎可见度时 | [👉 详细配置与使用指南](tools/productivity-developer/marketingskills/README.md) |
 | **craft-anything** | 纯 Rust 编写的开源净室研究与软件重建引擎，内置 314 个 CLI/MCP 工具，支持检查任意网站/桌面应用/游戏并驱动编码 Agent 进行重建与多轮比对收敛 | 需要对现有网站、桌面程序或游戏进行深度/净室逆向研究，或让编码 Agent 自动复刻重建并校验一致性时 | [👉 详细配置与使用指南](tools/productivity-developer/craft-anything/README.md) |
 | **chuanban-antigravity-theme-patch** | 面向 Google Antigravity 的轻量级主题美化、四层字体排版、2,228 条母语级汉化与本地只读 SQLite 实时指标胶囊/Token 统计补丁，支持五段式日夜配色、中英一键双切与 2.5s 热重载无损定制 | 需要美化 Antigravity 界面配色与中西文字体排版、启用中文界面汉化、查看实时上下文速率与多维 Token 统计时 | [👉 详细配置与使用指南](tools/productivity-developer/chuanban-antigravity-theme-patch/README.md) |
+| **agy-powertools** | Antigravity 2.0 原生全能增强插件，提供九种界面语言、上下文与速度统计、本地用量与请求看板、紧凑排版与阶段汇报、会话分支与原位编辑、全文检索、多账号切换、免 TUN 独立代理及 SSH/WSL2 支持 | 需要为 Antigravity 2.0 增强中文/多语言界面、查看用量与 Token 热力图看板、使用会话分支/原位编辑/全文搜索、管理多账号或配置免 TUN 独立代理时 | [👉 详细配置与使用指南](tools/productivity-developer/agy-powertools/README.md) |
 
 ### 📈 金融理财 (Finance & Investment)
 
