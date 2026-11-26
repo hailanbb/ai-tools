@@ -171,6 +171,10 @@
         "https://github.com/storytold/craft-anything": {
             "tool_name": "craft-anything",
             "imported_at": "2026-11-18T11:26:27.466185+08:00"
+        },
+        "https://github.com/Anarcadia/chuanban-antigravity-theme-patch": {
+            "tool_name": "chuanban-antigravity-theme-patch",
+            "imported_at": "2026-11-26T23:17:30+08:00"
         }
     }
 }
