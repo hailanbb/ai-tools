@@ -13,6 +13,7 @@
 ├── README.md                   # 全局工具索引概览（本文件）
 └── tools/                      # 统一的分类工具/技能存放目录
     ├── antigravity-tools/      # Antigravity tools 专属分类目录
+    │   ├── agy-powertools/
     │   └── chuanban-antigravity-theme-patch/
     ├── mcp-servers/            # MCP 工具分类目录
     │   ├── enquire-mcp/
@@ -46,7 +47,6 @@
     ├── productivity-developer/ # 效能与开发工具分类目录
     │   ├── agency-agents/
     │   ├── agent-skills/
-    │   ├── agy-powertools/
     │   ├── ai-website-cloner-template/
     │   ├── andrej-karpathy-skills/
     │   ├── awesome-llm-apps/
